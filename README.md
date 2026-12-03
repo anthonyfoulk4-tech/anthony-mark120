@@ -1,1 +1,2 @@
 mark120
+for my final project i decided to make a website about Arizona. In my website there are 3 pages, a couple fun facts (about page), 4 places with images and links to external website for more information on that place (wonders of arizona page). and the home page, which tells you what the website is about. learn about arizona and explore the many more options arizona has to offer through the external links.
